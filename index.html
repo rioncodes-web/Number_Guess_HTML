@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- --------- player 1 --------- -->
+    <div class="mainBox player1">
+        <p class="player1Error"></p>
+        <h2>Player 1</h2>
+        <input class="player1Input" placeholder="Enter your number..." type="text">
+        <button class="player1Button">Next</button>
+    </div>
+
+    <!-- -------- player 2 ------ -->
+    <div class="mainBox player2">
+        <p class="player2Error"></p>
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+            <h2>Player 2</h2>
+            <h2><span class="count">5 </span>/ 5</h2>
+        </div>
+        <input class="player2Input" placeholder="Enter your number..." type="text">
+        <button class="player2Button">Next</button>
+    </div>
+
+    <!-- ------------- winner 1 --------- -->
+    <div class="winner1">
+        <img src="https://i.gifer.com/embedded/download/5FGG.gif" alt="winner 1">
+        <h2 style="color: aliceblue;">You lost to player 1</h2>
+    </div>
+
+    <!-- -------- winner 2 ----------- -->
+    <div class="winner2">
+        <img src="https://i0.wp.com/carsalesprofessional.com/wp-content/uploads/2017/07/victory-gif.gif?fit=500%2C285&ssl=1" alt="winner 1">
+        <h2 style="color: aliceblue; text-align: center;">You won</h2>
+    </div>
+
+    <button class="restart" style="display: none;">Restart</button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
